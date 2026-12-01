@@ -10,7 +10,7 @@
     <linkfile src="kleaf/bzlmod/bazel.MODULE.bazel" dest="MODULE.bazel" />
   </project>
   <project path="common" name="kernel/common" revision="android17-6.18-2026-12" upstream="android17-6.18-2026-12" dest-branch="android17-6.18-2026-12" />
-  <project path="common-modules/wonder" name="kernel/common-modules/wonder" revision="f70b3a428939460201f8ebbca0bf309027dd7320" upstream="android17-6.18" dest-branch="android17-6.18" />
+  <project path="common-modules/wonder" name="kernel/common-modules/wonder" revision="5d679744c90c78999e036376f7808a15b4bdf323" upstream="android17-6.18" dest-branch="android17-6.18" />
   <project path="common-modules/trusty" name="kernel/common-modules/trusty" />
   <project path="common-modules/virtio-media" name="platform/external/virtio-media" />
   <project path="common-modules/virtual-device" name="kernel/common-modules/virtual-device" revision="d6f0ff6bdb11dca7251b5501e3b4b4be7df57e86" upstream="android17-6.18" dest-branch="android17-6.18" />
@@ -61,7 +61,7 @@
   <project path="external/zstd" name="platform/external/zstd" groups="ddk" />
 
   <!-- dependencies for GBL -->
-  <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="4fedf1a9b07770b2b3a1af637b50a268c5fea7d6" upstream="gbl-android17" dest-branch="gbl-android17" />
+  <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="e2436e8532b6ceefceb1195704c3a2bb77f1ce4c" upstream="gbl-android17" dest-branch="gbl-android17" />
   <project path="external/arm-trusted-firmware" name="platform/external/arm-trusted-firmware" />
   <project path="external/boringssl" name="platform/external/boringssl" />
   <project path="external/compiler-rt" name="platform/external/compiler-rt" />
