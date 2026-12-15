@@ -8,7 +8,6 @@
     <linkfile src="kleaf/bzlmod/bazel.MODULE.bazel" dest="MODULE.bazel"/>
   </project>
   <project path="common" name="kernel/common" revision="android-mainline-riscv64"/>
-  <project path="common-modules/wonder" name="kernel/common-modules/wonder" revision="android-mainline"/>
   <project path="common-modules/trusty" name="kernel/common-modules/trusty"/>
   <project path="common-modules/virtio-media" name="platform/external/virtio-media"/>
   <project path="common-modules/virtual-device" name="kernel/common-modules/virtual-device" revision="android-mainline-riscv64"/>
@@ -18,7 +17,7 @@
   <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" groups="ddk"/>
   <project path="prebuilts/clang-tools" name="platform/prebuilts/clang-tools" clone-depth="1" groups="ddk"/>
   <project path="prebuilts/kernel-build-tools" name="kernel/prebuilts/build-tools" clone-depth="1" groups="ddk"/>
-  <project path="prebuilts/rust-toolchain/linux-x86" name="platform/prebuilts/rust-toolchain/linux-x86" clone-depth="1" groups="ddk"/>
+  <project path="prebuilts/rust-toolchain/linux-musl-x86" name="platform/prebuilts/rust-toolchain/linux-musl-x86" clone-depth="1" groups="ddk"/>
   <project path="prebuilts/ndk-r27" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="ddk"/>
 
   <!-- Dependencies for testing (kunit, kselftests, ltp) -->
@@ -27,7 +26,6 @@
   <project path="prebuilts/jdk/jdk11" name="platform/prebuilts/jdk/jdk11" clone-depth="1"/>
   <project path="external/libcap-ng" name="platform/external/libcap-ng"/>
   <project path="external/libcap" name="platform/external/libcap"/>
-  <project path="test/ltp" name="platform/external/ltp"/>
 
   <!-- deps for for bzlmod -->
   <project path="external/bazel-contrib-bazel_features" name="platform/external/bazel-contrib-bazel_features" groups="ddk-external"/>
@@ -45,6 +43,7 @@
   <project path="external/python/absl-py" name="platform/external/python/absl-py" groups="ddk-external"/>
 
   <!-- local_repository()'s dependencies -->
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" groups="ddk"/>
   <project path="external/argp-standalone" name="platform/external/argp-standalone" groups="ddk"/>
   <project path="external/avb" name="platform/external/avb" groups="ddk"/>
   <project path="external/dtc" name="platform/external/dtc" groups="ddk"/>
@@ -53,8 +52,10 @@
   <project path="external/lz4" name="platform/external/lz4" groups="ddk"/>
   <project path="external/obstack" name="platform/external/obstack" groups="ddk"/>
   <project path="external/pigz" name="platform/external/pigz" groups="ddk"/>
+  <project path="external/protobuf" name="platform/external/protobuf" groups="ddk"/>
+  <project path="external/stg" name="platform/external/stg" groups="ddk"/>
   <project path="external/toybox" name="platform/external/toybox" groups="ddk"/>
-  <project path="external/zlib" name="platform/external/zlib" groups="ddk"/>
+  <project path="external/zlib" name="platform/external/zlib-madler" groups="ddk"/>
   <project path="external/zopfli" name="platform/external/zopfli" groups="ddk"/>
   <project path="external/zstd" name="platform/external/zstd" groups="ddk"/>
 
@@ -68,6 +69,7 @@
   <project path="external/elfutils" name="platform/external/elfutils"/>
   <project path="external/googletest" name="platform/external/googletest"/>
   <project path="external/mtools" name="platform/external/mtools"/>
+  <project path="external/nasm" name="platform/external/nasm"/>
   <project path="external/rust/android-crates-io" name="platform/external/rust/android-crates-io"/>
   <project path="prebuilts/fuchsia_sdk" name="platform/prebuilts/fuchsia_sdk" clone-depth="1" revision="gbl-mainline"/>
   <project path="prebuilts/vmm" name="device/google/cuttlefish_vmm" clone-depth="1" />
